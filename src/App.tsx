@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { Analytics } from '@vercel/analytics/react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SonarAudioEngine } from './audio/sonarAudio';
 import {
@@ -595,6 +596,7 @@ export default function App() {
           onSwitchToExpedition={() => handleSwitchMode('expedition')}
         />
       )}
+      <Analytics />
     </div>
   );
 }
