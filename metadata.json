@@ -1,0 +1,6 @@
+{
+  "name": "Deep Sea Descent: 0m to 11,000m",
+  "description": "An interactive 60 FPS scrollytelling ocean documentary descending from the sunlit surface to Challenger Deep with live bathysphere telemetry, bioluminescent particles, and synthesized Web Audio sonar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
